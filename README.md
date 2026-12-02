@@ -4,6 +4,14 @@ A minimal, 100% offline Android app with one job: play a random audio file from 
 
 Built with Kotlin, Jetpack Compose, Material 3 (Dynamic Color), and AndroidX Media3.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/screen1.png" width="260" alt="RandNotify screenshot 1" />
+  <img src="docs/screenshots/screen2.png" width="260" alt="RandNotify screenshot 2" />
+  <img src="docs/screenshots/screen3.png" width="260" alt="RandNotify screenshot 3" />
+</p>
+
 ## Features
 
 - **Pure random playback** — imports any number of sounds and picks uniformly at random on every notification.
